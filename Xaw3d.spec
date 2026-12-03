@@ -1,7 +1,7 @@
 Summary:	A version of the MIT Athena widget set for X
 Name:		Xaw3d
 Version:	1.6.6
-Release:	1
+Release:	2
 Group:		System/Libraries
 BuildRequires:	autoconf
 BuildRequires:	automake
@@ -17,7 +17,7 @@ BuildRequires:	libtool-base
 BuildRequires:	x11-util-macros
 Source0:	https://xorg.freedesktop.org/individual/lib/lib%{name}-%{version}.tar.xz
 Patch0:		libXaw3d-soname-7.patch
-Url:            https://xorg.freedesktop.org/individual/lib/
+Url:            https://www.x.org/
 License:	MIT
 
 %description
